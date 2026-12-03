@@ -22,6 +22,10 @@
     <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
     </PropertyGroup>
 
+    <PropertyGroup Condition="'$(TargetFramework)' == 'net11.0'">
+        <Features>$(Features);runtime-async=on</Features>
+    </PropertyGroup>
+
     <ItemGroup Condition="'$(TargetFramework)' != 'net48'">
         <!--<FrameworkReference Include="Microsoft.AspNetCore.App" />-->
     </ItemGroup>
