@@ -19,10 +19,6 @@
         <AssemblyOriginatorKeyFile>..\SigningKey\WebFormsForCore.snk</AssemblyOriginatorKeyFile>
         <AllowedOutputExtensionsInPackageBuildOutputFolder>$(AllowedOutputExtensionsInPackageBuildOutputFolder);.pdb</AllowedOutputExtensionsInPackageBuildOutputFolder>
     </PropertyGroup>
-    
-    <PropertyGroup Condition="'$(TargetFramework)' == 'net11.0'">
-        <Features>$(Features);runtime-async=on</Features>
-    </PropertyGroup>
 
     <ItemGroup Condition="$(TargetFramework) == 'net8.0'">
         <PackageReference Include="Microsoft.CodeAnalysis" />

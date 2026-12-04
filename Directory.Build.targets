@@ -1,0 +1,7 @@
+<Project>
+    <!-- Runtime async needs the async helpers of the .NET 11 runtime: the net10.0 build of BibleMarkdown cannot use it. This is a .targets file because the
+         target framework is not known yet when Directory.Build.props is read (the Features are only used when the compiler runs). -->
+    <PropertyGroup Condition="$([MSBuild]::IsTargetFrameworkCompatible('$(TargetFramework)', 'net11.0'))">
+        <Features>$(Features);runtime-async=on</Features>
+    </PropertyGroup>
+</Project>

@@ -22,10 +22,6 @@
         <EmbedUntrackedSources>false</EmbedUntrackedSources>
         <AllowedOutputExtensionsInPackageBuildOutputFolder>$(AllowedOutputExtensionsInPackageBuildOutputFolder);.pdb</AllowedOutputExtensionsInPackageBuildOutputFolder>
     </PropertyGroup>
-
-    <PropertyGroup Condition="'$(TargetFramework)' == 'net11.0'">
-        <Features>$(Features);runtime-async=on</Features>
-    </PropertyGroup>
         
     <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
         <DebugType>portable</DebugType>
