@@ -313,6 +313,8 @@ namespace System.Web.Hosting
 			return headersSent;
 		}
 
+		public override bool IsSecure() => Context.Request.IsHttps;
+
 		public override bool IsClientConnected() => true;
 		/// <summary>
 		/// True when the request came in over TLS. Also true behind a TLS-terminating reverse proxy when the
